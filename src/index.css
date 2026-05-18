@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: var(--primary);
+  --color-accent: #D4A373;
+  --color-text-main: var(--foreground);
+  --color-text-muted: var(--muted-foreground);
+  --color-bg-tint: var(--muted);
+  --color-surface: var(--surface);
+  --color-border: var(--border);
+  --color-background: var(--background);
+
+  --font-heading: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  :root {
+    --primary: #4A6741;
+    --background: #F7F8F3;
+    --foreground: #2D332E;
+    --surface: #FFFFFF;
+    --border: #E1E5D5;
+    --muted: #F1F3EA;
+    --muted-foreground: #5C635E;
+  }
+
+  .dark {
+    --primary: #6B8E5F;
+    --background: #121413;
+    --foreground: #E0E4E1;
+    --surface: #1E221F;
+    --border: #2D332E;
+    --muted: #1A1D1A;
+    --muted-foreground: #A0A8A2;
+  }
+
+  body {
+    font-family: var(--font-body);
+    color: var(--color-text-main);
+    background-color: var(--color-background);
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}

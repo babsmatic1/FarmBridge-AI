@@ -1,0 +1,6 @@
+{
+  "name": "FarmBridge",
+  "description": "An AI-powered agritech platform that connects farmers directly to buyers, logistics, and financial services in Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
