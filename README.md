@@ -43,7 +43,7 @@ This contains everything you need to run your app locally.
 1.  **Clone the repository:**
     ```bash
     git clonehttps://github.com/babsmatic1/FarmBridge-AI.git
-      ```
+    ```
 2.  **Navigate into the project:**
     ```bash
     cd FarmBridge-AI
@@ -59,11 +59,32 @@ This contains everything you need to run your app locally.
     ```
 5.  **Run the development server:**
     `bash
-    npm run dev
-    `
+npm run dev
+`
     The application will be available at `http://localhost:3000` (or another port if 3000 is in use).
 
+## 📂 File Structure
+
+The project is structured as a standard Vite + React application.
+
+```
+/
+├── public/         # Static assets
+├── src/
+│   ├── assets/     # Images, fonts, etc.
+│   ├── components/ # Reusable React components (e.g., FarmBridgeAI, Messages)
+│   ├── lib/        # Utilities and library initializations (e.g., firebase.ts)
+│   ├── pages/      # Top-level page components (e.g., Home, Logistics)
+│   ├── App.tsx     # Main application component with routing
+│   ├── main.tsx    # Entry point of the application
+│   └── i18n.ts     # Internationalization configuration
+├── .env.local      # Environment variables (ignored by git)
+├── README.md       # This file
+└── package.json    # Project dependencies and scripts
+```
+
 ### Team Members
+
 1. **Ifeanyi Afulukwe**
 2. **Abdullahi Babatunde**
 3. **Favour Ohenhen**
